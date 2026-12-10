@@ -1,11 +1,14 @@
 <div align="center">
 
-# Ravinder Poonia
+  <h1>Ravinder Poonia</h1>
+  <p><strong>Founder at <a href="https://www.raavilabs.in">Raavi Labs</a> — I make AI work for your business.</strong></p>
 
-**Founder at [Raavi Labs](https://www.raavilabs.in) — I make AI work for your business.**
-
-[[https://img.shields.io/badge/raavilabs.in-0F172A?style=for-the-badge&logo=vercel&logoColor=white]](https://www.raavilabs.in)
-[[https://img.shields.io/badge/hello%40raavilabs.in-2563EB?style=for-the-badge&logo=gmail&logoColor=white]](mailto:hello@raavilabs.in)
+  <p>
+    <a href="https://www.raavilabs.in"><img src="https://img.shields.io/badge/Portfolio-raavilabs.in-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio — raavilabs.in" /></a>
+    <a href="https://www.raavilabs.in/projects"><img src="https://img.shields.io/badge/Live%20Projects-Showcase-10B981?style=for-the-badge&logo=appstore&logoColor=white" alt="Live Projects" /></a>
+    <a href="https://www.raavilabs.in/explore"><img src="https://img.shields.io/badge/AI%20Playbooks-Explore-7C3AED?style=for-the-badge&logo=sparkles&logoColor=white" alt="AI Playbooks" /></a>
+    <a href="mailto:hello@raavilabs.in"><img src="https://img.shields.io/badge/Email-hello%40raavilabs.in-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Raavi Labs" /></a>
+  </p>
 
 </div>
 
@@ -15,32 +18,35 @@
 
 I design and ship practical AI systems, web platforms, and native mobile products from zero to production—built for real users and measurable business outcomes.
 
-- **AI Systems & Automation** — Custom agent workflows, MCP integrations, and internal tooling that cut manual ops.
+- **AI Systems & Automation** — Custom agent workflows, MCP servers, and internal tooling that eliminate manual ops.
 - **Web & Full-Stack Products** — Fast, clean Next.js and TypeScript applications deployed end-to-end.
-- **Shipped iOS Apps** — End-to-end mobile engineering with React Native, Expo, and Swift.
+- **Shipped iOS Apps** — Consumer mobile products built with React Native, Expo, and Swift.
 
 ---
 
-### Live Products
+### Live Products & Flagship Work
 
-| Product | Description | Link |
+| Product | What It Does | Link |
 | :--- | :--- | :--- |
-| **Raavi Labs** | Studio portfolio, AI playbooks, and live product showcases | [raavilabs.in](https://www.raavilabs.in) |
-| **BiteFix** | Live consumer iOS application on the Apple App Store | [Showcase](https://www.raavilabs.in/projects) |
-| **Driftzz** | Live consumer iOS application on the Apple App Store | [Showcase](https://www.raavilabs.in/projects) |
+| **Raavi Labs** | Studio portfolio, live demos, and practical AI playbooks | [Visit raavilabs.in](https://www.raavilabs.in) |
+| **BiteFix** | Live consumer iOS app on the Apple App Store | [View Showcase](https://www.raavilabs.in/projects) |
+| **Driftzz** | Live consumer iOS app on the Apple App Store | [View Showcase](https://www.raavilabs.in/projects) |
+| **FlyMascots** | Open-source AI agent skill for spring-animated 3D app mascots | [View Repository](https://github.com/Ravinder82/FlyMascots) |
 
 ---
 
 ### Core Stack
 
-[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white]
-[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white]
-[https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB]
-[https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white]
-[https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white]
-[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white]
-[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
-[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white]
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
 
 ---
 
@@ -48,5 +54,7 @@ I design and ship practical AI systems, web platforms, and native mobile product
 
 Building an AI product, automating a workflow, or need a senior product engineer to ship fast?
 
-- **Portfolio:** [https://www.raavilabs.in](https://www.raavilabs.in)
-- **Email:** [hello@raavilabs.in](mailto:hello@raavilabs.in)
+<p>
+  <a href="https://www.raavilabs.in"><img src="https://img.shields.io/badge/Visit-raavilabs.in-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="raavilabs.in" /></a>
+  <a href="mailto:hello@raavilabs.in"><img src="https://img.shields.io/badge/Email-hello%40raavilabs.in-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="hello@raavilabs.in" /></a>
+</p>
